@@ -30,7 +30,7 @@ The ps2sdk provides a large number of the basic software libraries required to a
 6. make
 7. make install
 
-**Note:** ensure that you have the necessary priviledges before executing _make install_.
+**Note:** ensure that you have the necessary privileges before executing _make install_.
 
 ### Upgrading
 1. Get an updated copy of the PS2SDK:
@@ -45,7 +45,7 @@ The ps2sdk provides a large number of the basic software libraries required to a
 4. make
 5. make install
 
-**Note:** ensure that you have the necessary priviledges before executing _make install_.
+**Note:** ensure that you have the necessary privileges before executing _make install_.
 
 ### Binary Release Structure
 A binary release of PS2SDK will include the following directories:
